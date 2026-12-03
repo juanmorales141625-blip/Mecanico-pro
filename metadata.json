@@ -1,0 +1,6 @@
+{
+  "name": "Mecánico Pro AI",
+  "description": "Plataforma automotriz multimarca gratuita con diagnóstico inteligente OBD2 e IA, laboratorio de multímetro, diagramas, academia, videoteca y repuestos en El Salvador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
